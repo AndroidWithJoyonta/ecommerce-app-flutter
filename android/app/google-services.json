@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1013931517206",
+    "project_id": "flutter-6216b",
+    "storage_bucket": "flutter-6216b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1013931517206:android:2952e181501ee62a7d9c37",
+        "android_client_info": {
+          "package_name": "com.example.test_ecomoerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfH__hSh_z9ntaalRHeM2uEZmrRYqANLs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
